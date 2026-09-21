@@ -8,6 +8,7 @@
 
 | Version | Release Date | Notes |
 |--------|-------------|------|
+| [26.9.1](https://logiquecodellp.github.io/logiquecode-release-notes/26_9_1.html) | 12 Sep 2026 | System-Wide Enhancements, Bug Fixes, and Workflow Optimization Across GPMA, CMRKS, LMS, ERP & DPMS |
 | [26.8.2](https://logiquecodellp.github.io/logiquecode-release-notes/26_8_2.html) | 14 Aug 2026 | Intelligent Automation & End-to-End Workflow Control, Enhancements and Bug fixes across GPMA, CMRKS, LMS, ERP & DPMS |
 | [26.8.1](https://logiquecodellp.github.io/logiquecode-release-notes/26_8_1.html) | 1 Aug 2026 | Smarter Operations, AI-Powered Insights & Faster Workflows for GPMA, CMRKS, LMS, ERP & DPMS |
 | [26.7.2](https://logiquecodellp.github.io/logiquecode-release-notes/26_7_2.html) | 18 July 2026 | Enhancements and Bug fixes across GPMA, CMRKS, LMS & DPMS |
